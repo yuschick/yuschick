@@ -22,8 +22,8 @@ Daniel Yuschick is a design systems lead, architect, and engineer who turns desi
 | 22.10.2026    | Zeroheight's Converge          | Newcastle, UK   |  Codebase to Community: Rebuilding Trust in Legacy Design Systems                                                              |
 | 07.10.2026    | Frontmania                     | Amsterdam, NL   | Codebase to Community: Rebuilding Trust in Legacy Design Systems<br />The Shopping Dead: A Zombie's Guide to Web Accessibility |
 | 17.09.2026    | NDC Oslo                       | Oslo, NO        |  The Shopping Dead: A Zombie's Guide to Web Accessibility                                                                      |
-| 03.06.2026    | NDC Copenhagen                 | Copenhagen, DK  |  Building Better Components — A Journey to a More Resilient Frontend                                                           |
 | 08.06.2026    | Future Frontend                | Helsinki, FI    |  Accessibility Adventures: Lost Secrets of Forced Colors Mode                                                                  |
+| 03.06.2026    | NDC Copenhagen                 | Copenhagen, DK  |  Building Better Components — A Journey to a More Resilient Frontend                                                           |
 | 25.02.2026    | axe-con                        | Virtual         |  Accessibility Adventures: Lost Secrets of Forced Colors Mode                                                                  |
 | 23.02.2026    | HelsinkiJS                     | Helsinki, FI    |  Accessibility Adventures: Lost Secrets of Forced Colors Mode                                                                  |
 | 11.02.2026    | Hive Helsinki                  | Helsinki, FI    |  The Shopping Dead: An Accessible Web For The Undead                                                                           |
@@ -34,7 +34,7 @@ Daniel Yuschick is a design systems lead, architect, and engineer who turns desi
 | 27.08.2025    | Hive Helsinki                  | Helsinki, FI    |  Navigating a Tough Job Market: Lessons from Experience                                                                        |
 | 03.06.2025    | Webinale                       | Berlin, DE      |  Approach With Care - Making Digital Accessibility Feel Natural                                                                |
 | 29.05.2025    | Into Design Systems            | Virtual         |  Handoff: Tips for Documentation, Accessibility and Collaboration                                                              |
-| 27-28.05.2025 | Furure Frontend                | Helsinki, FI    |  Conference MC                                                                                                                 |
+| 27-28.05.2025 | Future Frontend                | Helsinki, FI    |  Conference MC                                                                                                                 |
 | 28.05.2025    | Turku ❤️ Frontend              | Turku, FI       |  Lift Off! Hand Off! Design Systems Bridging Time And Space (And Species?)                                                     |
 | 21.05.2025    | NDC Oslo                       | Oslo, NO        |  Building Better Components — A Journey to a More Resilient Frontend                                                           |
 | 11.03.2025    | HelsinkiJS                     | Helsinki, FI    |  The Shopping Dead: Accessible Live Data For The Unalive                                                                       |
